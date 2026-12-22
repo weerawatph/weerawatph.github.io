@@ -205,7 +205,7 @@ img.profile-mark {
     margin: 0;
     font-size: clamp(31px, 3vw, 43px);
     font-weight: 500;
-    letter-spacing: -.035em;
+    letter-spacing: -.135em;
     line-height: 1.12;
 }
 
@@ -292,9 +292,9 @@ img.profile-mark {
 .publication-group h3 {
     margin: 0 0 3px;
     color: var(--link);
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 600;
-    letter-spacing: .05em;
+    letter-spacing: -.03em;
 }
 
 .publication-list,
